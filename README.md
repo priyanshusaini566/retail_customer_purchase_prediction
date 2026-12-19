@@ -45,7 +45,7 @@ This creates `data/customer_data.csv` with 5,000 simulated customer sessions
 the actual purchase outcome).
 
 > **Using real data instead?** Replace this step with your own CSV as long as it
-> has the same column names (see Features section below).
+> has the same column name (see Features section below).
 
 ### 3. Train the model
 ```bash
