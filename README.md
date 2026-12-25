@@ -2,7 +2,7 @@
 
 Predicts whether an e-commerce website visitor will **purchase (Yes/No)** and gives a
 **purchase probability (%)**, based on their real-time browsing behavior — pages viewed,
-time on site, previous visits, cart activity, device type, and purchase history.
+time on site, previous visits, cart activity, device, and purchase history.
 
 **ML Type:** Binary Classification
 **Models:** Logistic Regression vs. Random Forest (best one auto-selected by ROC-AUC)
