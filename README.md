@@ -5,7 +5,7 @@ Predicts whether an e-commerce website visitor will **purchase (Yes/No)** and gi
 time on site, previous visits, cart activity, device, and purchase history.
 
 **ML Type:** Binary Classification
-**Models:** Logistic Regression vs. Random Forest (best one auto-selected by ROC-AUC)
+**Models:** Logistic Regression vs. Random Forest (best one auto-selected by ROC)
 ---
 
 ## 📁 Project Structure
