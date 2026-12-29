@@ -57,7 +57,7 @@ This will:
 - Print accuracy, precision, recall, F1, and ROC for both
 - Auto-select the best model by ROC-AUC
 - Save the trained pipeline to `model/purchase_model.pkl`
-- Save confusion matrix, ROC curve, and feature importance charts
+- Save confusion matrix, ROC curve, and feature importance chart
 
 Expected output (your numbers may vary slightly):
 ```
