@@ -66,7 +66,7 @@ LogisticRegression     0.831     0.7455  0.6797  0.7111   0.8886
 RandomForest           0.800     0.6410  0.7876  0.7067   0.8813
 ```
 
-### 4. Launch the live demo app
+### 4. Launch the live demo ap
 ```bash
 streamlit run app.py
 ```
